@@ -18,8 +18,6 @@ gruvbox-dark-hard
 
 solarized-dark-higher-contrast
 
-templates
-
 tokyo-night
 
 tomorrow-night
