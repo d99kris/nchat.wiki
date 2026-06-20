@@ -1,2 +1,2 @@
 nchat wiki contents:
-- [Themes](../Themes)
+- [Themes](Themes)
