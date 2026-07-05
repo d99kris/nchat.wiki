@@ -32,6 +32,10 @@ This page contains screenshots of the themes available in nchat.
 
 <img width="842" height="626" alt="screenshot-nchat-gruvbox-dark-hard" src="https://github.com/user-attachments/assets/72421def-7dcd-43c9-b92c-82d67de19a89" />
 
+### purple-light
+
+<img width="842" height="626" alt="screenshot-nchat-purple-light" src="https://github.com/user-attachments/assets/d30d2d05-21ad-4038-9116-64fd8650080f" />
+
 ### solarized-dark-higher-contrast
 
 <img width="842" height="626" alt="screenshot-nchat-solarized-dark-higher-contrast" src="https://github.com/user-attachments/assets/de5c879a-3b58-4881-a175-1600dfa7bf7a" />
