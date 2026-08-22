@@ -1,5 +1,7 @@
 This page contains screenshots of the themes available in nchat.
 
+To propose a new theme, open a [feature request](https://github.com/d99kris/nchat/discussions/new?category=ideas) with a screenshot of it for consideration.
+
 ### ayu-dark
 
 <img width="842" height="626" alt="screenshot-nchat-ayu-dark" src="https://github.com/user-attachments/assets/8d9c92e3-26d9-49da-894d-c885f9b05080" />
