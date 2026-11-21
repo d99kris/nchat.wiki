@@ -2,14 +2,20 @@ This page contains screenshots of the themes available in nchat.
 
 To install a theme, run the command below it while nchat is not running.
 
-To propose a new theme, open a [feature request](https://github.com/d99kris/nchat/discussions/new?category=ideas) with a screenshot of it for consideration.
+### default
+
+<img width="738" alt="screenshot-nchat-default" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-default.png">
+
+```
+nchat --theme default
+```
 
 ### ayu-dark
 
 <img width="738" alt="screenshot-nchat-ayu-dark" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-ayu-dark.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/ayu-dark/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme ayu-dark
 ```
 
 ### basic-color
@@ -17,7 +23,7 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/ayu-dark/{color,use
 <img width="738" alt="screenshot-nchat-basic-color" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-basic-color.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/basic-color/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme basic-color
 ```
 
 ### catppuccin-mocha
@@ -25,15 +31,7 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/basic-color/{color,
 <img width="738" alt="screenshot-nchat-catppuccin-mocha" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-catppuccin-mocha.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/catppuccin-mocha/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
-```
-
-### default
-
-<img width="738" alt="screenshot-nchat-default" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-default.png">
-
-```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/default/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme catppuccin-mocha
 ```
 
 ### dracula
@@ -41,7 +39,7 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/default/{color,user
 <img width="738" alt="screenshot-nchat-dracula" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-dracula.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/dracula/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme dracula
 ```
 
 ### espresso
@@ -49,15 +47,7 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/dracula/{color,user
 <img width="738" alt="screenshot-nchat-espresso" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-espresso.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/espresso/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
-```
-
-### gruvbox-dark-hard
-
-<img width="738" alt="screenshot-nchat-gruvbox-dark-hard" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-gruvbox-dark-hard.png">
-
-```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/gruvbox-dark-hard/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme espresso
 ```
 
 ### gruvbox-dark
@@ -65,7 +55,15 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/gruvbox-dark-hard/{
 <img width="738" alt="screenshot-nchat-gruvbox-dark" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-gruvbox-dark.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/gruvbox-dark/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme gruvbox-dark
+```
+
+### gruvbox-dark-hard
+
+<img width="738" alt="screenshot-nchat-gruvbox-dark-hard" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-gruvbox-dark-hard.png">
+
+```
+nchat --theme gruvbox-dark-hard
 ```
 
 ### pastel-blue
@@ -73,7 +71,7 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/gruvbox-dark/{color
 <img width="738" alt="screenshot-nchat-pastel-blue" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-pastel-blue.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/pastel-blue/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme pastel-blue
 ```
 
 ### purple-light
@@ -81,15 +79,15 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/pastel-blue/{color,
 <img width="738" alt="screenshot-nchat-purple-light" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-purple-light.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/purple-light/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme purple-light
 ```
 
-### solarized-dark-higher-contrast
+### solarized-dark-hc
 
-<img width="738" alt="screenshot-nchat-solarized-dark-higher-contrast" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-solarized-dark-higher-contrast.png">
+<img width="738" alt="screenshot-nchat-solarized-dark-hc" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-solarized-dark-hc.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/solarized-dark-higher-contrast/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme solarized-dark-hc
 ```
 
 ### tokyo-night
@@ -97,7 +95,7 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/solarized-dark-high
 <img width="738" alt="screenshot-nchat-tokyo-night" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-tokyo-night.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/tokyo-night/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme tokyo-night
 ```
 
 ### tomorrow-night
@@ -105,7 +103,7 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/tokyo-night/{color,
 <img width="738" alt="screenshot-nchat-tomorrow-night" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-tomorrow-night.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/tomorrow-night/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme tomorrow-night
 ```
 
 ### zenbones-dark
@@ -113,7 +111,7 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/tomorrow-night/{col
 <img width="738" alt="screenshot-nchat-zenbones-dark" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-zenbones-dark.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/zenbones-dark/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme zenbones-dark
 ```
 
 ### zenburned
@@ -121,5 +119,5 @@ curl -fL "https://github.com/d99kris/nchat/raw/master/themes/zenbones-dark/{colo
 <img width="738" alt="screenshot-nchat-zenburned" src="https://raw.githubusercontent.com/wiki/d99kris/nchat/images/screenshot-nchat-zenburned.png">
 
 ```
-curl -fL "https://github.com/d99kris/nchat/raw/master/themes/zenburned/{color,usercolor}.conf" -o ~/.config/nchat/#1.conf
+nchat --theme zenburned
 ```
